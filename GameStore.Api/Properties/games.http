@@ -1,0 +1,29 @@
+GET http://localhost:5099/games
+
+###
+GET http://localhost:5099/games/1
+
+###
+POST http://localhost:5099/games
+Content-Type: application/json
+
+{
+  "name": "Assasins Creed",
+  "genre":"Adventure",
+  "price": 59.99,
+  "releaseDate":"2019-02-05"
+}
+
+###
+PUT http://localhost:5099/games/1
+Content-Type: application/json
+
+{
+  "name": "Assassins Creed Brotherhood",
+  "genre": "Adventure",
+  "price": 21.99,
+  "releaseDate":"2019-02-05"
+}
+
+###
+DELETE http://localhost:5099/games/1
