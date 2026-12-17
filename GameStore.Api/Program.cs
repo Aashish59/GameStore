@@ -1,11 +1,10 @@
 using GameStore.Api.Data;
 using GameStore.Api.Endpoints;
+using GameStore.Api.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddValidation();
-
-var connString = "Data Source=GameStore.db";
-builder.Services.AddSqlite<GameStoreContext>(connString);
+builder.AddGamesStoreDb();
 
 var app = builder.Build();
 
@@ -13,4 +12,7 @@ var app = builder.Build();
 
 
 app.MapGamesEndPoints();
+app.MapGenresEndpoints();
+
+app.MigrateDb();
 app.Run();

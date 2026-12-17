@@ -1,0 +1,19 @@
+using Microsoft.EntityFrameworkCore;
+using GameStore.Api.Data;
+using GameStore.Api.Dtos;
+
+namespace GameStore.Api.Endpoints;
+
+public static class GenresEndPoints
+{
+  public static void MapGenresEndpoints(this WebApplication app)
+  {
+    var group = app.MapGroup("/genres");
+    group.MapGet("/", async (GameStoreContext dbContext) =>
+        await dbContext.Genre
+          .Select(genre => new GenreDto(genre.Id, genre.Name))
+          .AsTracking()
+          .ToListAsync()
+    );
+  }
+}
