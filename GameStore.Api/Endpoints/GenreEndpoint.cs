@@ -12,7 +12,7 @@ public static class GenresEndPoints
     group.MapGet("/", async (GameStoreContext dbContext) =>
         await dbContext.Genre
           .Select(genre => new GenreDto(genre.Id, genre.Name))
-          .AsTracking()
+          .AsNoTracking()
           .ToListAsync()
     );
   }
