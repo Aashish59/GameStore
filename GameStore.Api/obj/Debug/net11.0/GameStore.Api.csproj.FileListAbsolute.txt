@@ -165,3 +165,13 @@
 /home/aashish/GameStore/GameStore.Api/bin/Debug/net11.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 /home/aashish/GameStore/GameStore.Api/bin/Debug/net11.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 /home/aashish/GameStore/GameStore.Api/bin/Debug/net11.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/tmp/claude-1000/s/911782180464/scratchpad/apibuild/appsettings.Development.json
+/tmp/claude-1000/s/911782180464/scratchpad/apibuild/appsettings.json
+/tmp/claude-1000/s/911782180464/scratchpad/apibuild/GameStore.Api.staticwebassets.runtime.json
+/tmp/claude-1000/s/911782180464/scratchpad/apibuild/GameStore.Api.staticwebassets.endpoints.json
+/tmp/claude-1000/s/911782180464/scratchpad/apibuild/GameStore.Api
+/tmp/claude-1000/s/911782180464/scratchpad/apibuild/GameStore.Api.deps.json
+/tmp/claude-1000/s/911782180464/scratchpad/apibuild/GameStore.Api.runtimeconfig.json
+/tmp/claude-1000/s/911782180464/scratchpad/apibuild/GameStore.Api.runtimeconfig.dev.json
+/tmp/claude-1000/s/911782180464/scratchpad/apibuild/GameStore.Api.dll
+/tmp/claude-1000/s/911782180464/scratchpad/apibuild/GameStore.Api.pdb
