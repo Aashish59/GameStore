@@ -13,7 +13,7 @@ public static class GameEndPoints
   const string GetGameEndpointName = "GetGame";
 
 
-  public static async Task MapGamesEndPoints(this WebApplication app)
+  public static void MapGamesEndPoints(this WebApplication app)
   {
     var group = app.MapGroup("/games");
 
